@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Bebou Piggy</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EFE3FF"/>
+      <stop offset="1" stop-color="#FFC9DE"/>
+    </linearGradient>
+    <radialGradient id="body" cx="0.4" cy="0.28" r="0.85">
+      <stop offset="0" stop-color="#FFD3E2"/>
+      <stop offset="0.6" stop-color="#FFB3CC"/>
+      <stop offset="1" stop-color="#F58CB2"/>
+    </radialGradient>
+    <radialGradient id="coin" cx="0.42" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#FFEB85"/>
+      <stop offset="0.55" stop-color="#FFD23F"/>
+      <stop offset="1" stop-color="#F7A21B"/>
+    </radialGradient>
+    <radialGradient id="blush">
+      <stop offset="0" stop-color="#FF6F9C" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#FF6F9C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="eye" cx="0.5" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#5A3418"/>
+      <stop offset="1" stop-color="#2A1608"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+
+  <!-- shadow -->
+  <ellipse cx="256" cy="452" rx="160" ry="18" fill="#B46AA0" opacity="0.2"/>
+
+  <g transform="translate(26 30) scale(0.9)">
+    <!-- coin going into the slot -->
+    <circle cx="256" cy="104" r="50" fill="#C47412"/>
+    <circle cx="256" cy="102" r="46" fill="url(#coin)"/>
+    <circle cx="256" cy="102" r="31" fill="none" stroke="#F7A21B" stroke-width="7"/>
+
+    <!-- legs, ears, tail -->
+    <g fill="#F07AA6" stroke="#B83A6E" stroke-width="8" stroke-linejoin="round">
+      <rect x="150" y="386" width="58" height="62" rx="22"/>
+      <rect x="304" y="386" width="58" height="62" rx="22"/>
+      <path d="M128 208 Q112 128 178 150 Z"/>
+      <path d="M384 208 Q400 128 334 150 Z"/>
+    </g>
+    <path d="M424 296 q34 -8 26 -34 q-8 -22 -28 -8" fill="none" stroke="#B83A6E" stroke-width="10" stroke-linecap="round"/>
+
+    <!-- body -->
+    <ellipse cx="256" cy="290" rx="176" ry="142" fill="#B83A6E"/>
+    <ellipse cx="256" cy="288" rx="170" ry="136" fill="url(#body)"/>
+    <ellipse cx="190" cy="198" rx="70" ry="26" fill="#fff" opacity="0.45" transform="rotate(-16 190 198)"/>
+    <rect x="208" y="160" width="96" height="16" rx="8" fill="#8E2A55"/>
+
+    <!-- cheeks -->
+    <ellipse cx="140" cy="318" rx="44" ry="28" fill="url(#blush)"/>
+    <ellipse cx="372" cy="318" rx="44" ry="28" fill="url(#blush)"/>
+
+    <!-- eyes -->
+    <ellipse cx="194" cy="258" rx="28" ry="32" fill="url(#eye)"/>
+    <ellipse cx="318" cy="258" rx="28" ry="32" fill="url(#eye)"/>
+    <circle cx="184" cy="246" r="11" fill="#fff"/>
+    <circle cx="308" cy="246" r="11" fill="#fff"/>
+    <circle cx="205" cy="268" r="5" fill="#fff"/>
+    <circle cx="329" cy="268" r="5" fill="#fff"/>
+
+    <!-- snout -->
+    <ellipse cx="256" cy="332" rx="62" ry="44" fill="#B83A6E"/>
+    <ellipse cx="256" cy="330" rx="56" ry="38" fill="#FF8FB5"/>
+    <ellipse cx="236" cy="330" rx="9" ry="13" fill="#8E2A55"/>
+    <ellipse cx="276" cy="330" rx="9" ry="13" fill="#8E2A55"/>
+
+    <!-- mouth -->
+    <path d="M240 390 q8 -11 16 0 q8 -11 16 0" fill="none" stroke="#8E2A55" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
